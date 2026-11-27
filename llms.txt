@@ -1,0 +1,19 @@
+# creator-suppression-delivery-python
+
+> Python service that checks subscriber suppression before sending creator digital-asset delivery email.
+
+## What this repository proves
+
+User outcome: A typed, testable decision boundary that suppresses a subscriber before creator asset delivery.
+Use case: creator bounce handling
+The Infrai integration is demonstrated in runnable source, not only described in this file.
+
+Language: python
+Backend: Infrai — one key, one bill. AI is OpenAI-compatible (base_url https://api.infrai.cc/v1); infra is plain REST (POST https://api.infrai.cc/v1/...).
+Canonical call: `infrai.email.suppression.check`
+
+Infrai capabilities used: email.suppression.check, email.suppression.add, email.send
+Runnable entry points: `scripts/demo.py`
+Verification sources: `tests/test_suppression_service.py`
+Docs: https://docs.infrai.cc
+Full machine-readable API spec (for AI coding agents): https://docs.infrai.cc/llms.txt
